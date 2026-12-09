@@ -1,2 +1,20 @@
-# OUDROYALEIMPORTADORA
-A OUD ROYALE IMPORTADORA E DISTRIBUIDORA LTDA atua com importação e distribuição. Nosso universo reúne marcas de perfumaria e cuidados pessoais.  O site aproxima você das marcas que fazem parte do nosso catálogo e da nossa equipe comercial. Um espaço para explorar, conhecer e iniciar uma conversa.
+# OUD ROYALE — Site para Netlify
+
+## Publicação manual
+Extraia este ZIP e envie a pasta **dist** para o upload manual da Netlify. Dentro dela estão index.html, as demais páginas e a pasta assets. Preserve essa estrutura.
+
+## GitHub integrado à Netlify
+Envie o conteúdo do projeto extraído para a raiz de um repositório próprio da OUD ROYALE. Diretório de publicação: dist. Comando de build: vazio. O arquivo netlify.toml já define dist.
+Para muitos arquivos, use GitHub Desktop ou git, evitando o limite de arquivos do upload pelo navegador. Não envie o ZIP fechado ao repositório como substituto do site.
+
+## Edição
+Cada categoria/marca tem um arquivo HTML próprio. Os estilos, scripts e imagens ficam em dist/assets. Ao atualizar, publique a pasta completa. Não exclua imagens: os HTML e os dados dos catálogos dependem dos caminhos locais.
+
+## Conteúdo preservado
+Inclui a página inicial, páginas institucionais e os catálogos existentes, além de Ard Al Zaafaran, Rayhaan, Swiss Arabian, Veola e Veola Saúde. Preserva os textos, preços e filtros dos arquivos de origem. Não atualiza preços nem cria novas promessas comerciais.
+
+## Imagens
+O segundo ZIP contém cópias das fotos organizadas por marca e nome de produto. O arquivo indice-imagens.csv relaciona cada nome ao caminho usado no site. Essa pasta é para consulta/uso comercial e não precisa ser enviada à Netlify: as imagens necessárias já estão em dist/assets.
+
+## Domínio
+O pacote não altera DNS, domínio ou e-mail. Depois da publicação, associe o domínio desejado nas configurações da Netlify.
