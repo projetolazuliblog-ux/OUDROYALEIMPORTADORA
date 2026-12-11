@@ -18,3 +18,7 @@ O segundo ZIP contém cópias das fotos organizadas por marca e nome de produto.
 
 ## Domínio
 O pacote não altera DNS, domínio ou e-mail. Depois da publicação, associe o domínio desejado nas configurações da Netlify.
+
+
+## Acesso de revendas
+Faixa no topo de todas as 21 páginas principais com botão REVENDAS CLICK, abrindo https://oroyaleimportadora.shopping.marketup.com/ em nova aba. Cores verde e dourado da OUD ROYALE, com adaptação para celular. O link de atendimento comercial foi mantido. Publique a pasta dist completa, preservando as subpastas.
