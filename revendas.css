@@ -1,0 +1,12 @@
+/* Faixa superior "REVENDAS CLICK" — presente em todas as páginas principais. */
+.oud-revendas-bar{display:flex;align-items:center;justify-content:space-between;gap:16px;background:#063d2e;color:#e2e9e4;padding:8px max(40px,calc((100% - 1280px)/2));font-size:12px;letter-spacing:.06em;line-height:1.4;border-bottom:1px solid rgba(227,195,131,.35)}
+.oud-revendas-copy{display:flex;align-items:center;justify-content:space-between;flex:1 1 auto;gap:15px;min-width:0;flex-wrap:wrap}
+.oud-revendas-copy>span{color:#e3c383}
+.oud-revendas-contact{color:#e2e9e4}
+.oud-revendas-button{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;min-height:34px;padding:7px 18px;border-radius:999px;background:linear-gradient(135deg,#e3c383,#a87825);color:#063d2e;font-weight:700;font-size:12px;letter-spacing:.12em;text-transform:uppercase;white-space:nowrap;box-shadow:0 2px 10px rgba(0,0,0,.25);transition:transform .15s ease,box-shadow .15s ease,filter .15s ease}
+.oud-revendas-button:hover{text-decoration:none;filter:brightness(1.06);transform:translateY(-1px);box-shadow:0 4px 14px rgba(0,0,0,.3)}
+.oud-revendas-button:focus-visible{outline:3px solid #e3c383;outline-offset:3px}
+@media(max-width:850px){.oud-revendas-bar{padding:8px 22px;font-size:10px}.oud-revendas-button{font-size:11px;padding:6px 14px}}
+@media(max-width:600px){.oud-revendas-bar{flex-direction:column;align-items:stretch;gap:8px;padding:8px 16px}.oud-revendas-copy{justify-content:center;text-align:center;gap:4px 12px}.oud-revendas-copy>span{font-size:9px}.oud-revendas-button{width:100%;min-height:40px}}
+@media(prefers-reduced-motion:reduce){.oud-revendas-button{transition:none}.oud-revendas-button:hover{transform:none}}
+@media print{.oud-revendas-bar{display:none}}

@@ -1,2 +1,6 @@
 [build]
+  # The repository stores pages, images and zipped asset folders flat in the root.
+  # build_dist.py assembles them into the dist/ layout the pages expect.
+  # Keep this line when uploading a new netlify.toml, otherwise updates are not published.
+  command = "python3 build_dist.py"
   publish = "dist"
