@@ -4,7 +4,7 @@
 Extraia este ZIP e envie a pasta **dist** para o upload manual da Netlify. Dentro dela estão index.html, as demais páginas e a pasta assets. Preserve essa estrutura.
 
 ## GitHub integrado à Netlify
-Envie o conteúdo do projeto extraído para a raiz de um repositório próprio da OUD ROYALE. Diretório de publicação: dist. Comando de build: vazio. O arquivo netlify.toml já define dist.
+Envie o conteúdo do projeto extraído para a raiz de um repositório próprio da OUD ROYALE. Diretório de publicação: dist. Comando de build: python3 build_dist.py. O arquivo netlify.toml já define os dois — ao enviar um netlify.toml novo, mantenha a linha `command = "python3 build_dist.py"`, senão as atualizações não são publicadas. O script monta a pasta dist a partir dos arquivos e ZIPs da raiz a cada deploy.
 Para muitos arquivos, use GitHub Desktop ou git, evitando o limite de arquivos do upload pelo navegador. Não envie o ZIP fechado ao repositório como substituto do site.
 
 ## Edição
@@ -21,4 +21,4 @@ O pacote não altera DNS, domínio ou e-mail. Depois da publicação, associe o 
 
 
 ## Acesso de revendas
-Faixa no topo de todas as 21 páginas principais com botão REVENDAS CLICK, abrindo https://oroyaleimportadora.shopping.marketup.com/ em nova aba. Cores verde e dourado da OUD ROYALE, com adaptação para celular. O link de atendimento comercial foi mantido. Publique a pasta dist completa, preservando as subpastas.
+Faixa no topo de todas as 21 páginas principais com botão REVENDAS CLICK, abrindo https://oroyaleimportadora.shopping.marketup.com/ em nova aba. Cores verde e dourado da OUD ROYALE, com adaptação para celular. O link de atendimento comercial foi mantido. Publique a pasta dist completa, preservando as subpastas. O estilo da faixa fica em revendas.css, na raiz do repositório.
